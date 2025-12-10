@@ -1,0 +1,8 @@
+{
+  "name": "@ecommerce-bni/config-tailwind",
+  "version": "1.0.0",
+  "main": "tailwind.config.js",
+  "dependencies": {
+    "tailwindcss": "3.4.15"
+  }
+}
