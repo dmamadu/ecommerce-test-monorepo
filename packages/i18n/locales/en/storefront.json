@@ -1,0 +1,34 @@
+{
+  "hero": {
+    "title": "Découvrez nos boutiques partenaires",
+    "subtitle": "Des milliers de produits de qualité"
+  },
+  "product": {
+    "price": "Prix",
+    "stock": "En stock",
+    "out_of_stock": "Rupture de stock",
+    "description": "Description",
+    "specifications": "Caractéristiques",
+    "reviews": "Avis clients",
+    "add_to_cart": "Ajouter au panier",
+    "quantity": "Quantité"
+  },
+  "cart": {
+    "title": "Mon panier",
+    "empty": "Votre panier est vide",
+    "subtotal": "Sous-total",
+    "shipping": "Frais de livraison",
+    "total": "Total",
+    "checkout": "Passer la commande",
+    "remove": "Retirer",
+    "update": "Mettre à jour"
+  },
+  "checkout": {
+    "title": "Finaliser ma commande",
+    "shipping_address": "Adresse de livraison",
+    "billing_address": "Adresse de facturation",
+    "payment_method": "Mode de paiement",
+    "order_summary": "Récapitulatif",
+    "place_order": "Confirmer la commande"
+  }
+}

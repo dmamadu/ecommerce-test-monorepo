@@ -1,0 +1,36 @@
+{
+  "dashboard": {
+    "title": "Tableau de bord",
+    "overview": "Vue d'ensemble",
+    "stats": "Statistiques"
+  },
+  "partners": {
+    "title": "Partenaires",
+    "list": "Liste des partenaires",
+    "create": "Créer un partenaire",
+    "edit": "Modifier le partenaire",
+    "validate": "Valider",
+    "reject": "Rejeter",
+    "suspend": "Suspendre",
+    "status": {
+      "pending": "En attente",
+      "active": "Actif",
+      "suspended": "Suspendu",
+      "rejected": "Rejeté"
+    }
+  },
+  "products": {
+    "title": "Produits",
+    "moderation": "Modération",
+    "approve": "Approuver",
+    "reject": "Rejeter",
+    "pending_review": "En attente de modération"
+  },
+  "financial": {
+    "title": "Finances",
+    "commissions": "Commissions",
+    "reports": "Rapports",
+    "total_revenue": "Chiffre d'affaires total",
+    "pending_payments": "Paiements en attente"
+  }
+}

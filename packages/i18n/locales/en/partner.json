@@ -1,0 +1,35 @@
+{
+  "shop": {
+    "title": "Ma boutique",
+    "configure": "Configurer",
+    "preview": "Aperçu",
+    "name": "Nom de la boutique",
+    "slug": "URL de la boutique",
+    "logo": "Logo",
+    "theme": "Thème",
+    "colors": {
+      "primary": "Couleur principale",
+      "secondary": "Couleur secondaire",
+      "accent": "Couleur d'accent"
+    }
+  },
+  "products": {
+    "title": "Mes produits",
+    "add": "Ajouter un produit",
+    "edit": "Modifier le produit",
+    "delete": "Supprimer le produit",
+    "name": "Nom du produit",
+    "price": "Prix",
+    "stock": "Stock",
+    "category": "Catégorie",
+    "images": "Images"
+  },
+  "orders": {
+    "title": "Mes commandes",
+    "new": "Nouvelles",
+    "processing": "En cours",
+    "shipped": "Expédiées",
+    "delivered": "Livrées",
+    "cancelled": "Annulées"
+  }
+}
